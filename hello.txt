@@ -1,1 +1,3 @@
 Learning Devops using Github
+It is a part of DevOps hackthon
+
